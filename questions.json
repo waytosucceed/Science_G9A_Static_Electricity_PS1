@@ -1,0 +1,22 @@
+{
+  "heading": "G9Aus_Static Electricity",
+  "topics": [
+    {
+      "heading": "Static Electricity",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": " Explain the process of charging a neutral metal object by conduction using a negatively charged rod. Describe in detail how electrons move during the contact charging.",
+          "text_area": "",
+          "answer": ["A neutral metal object can be charged by a negatively charged rod through conduction (contact charging). <br>When a negatively charged rod is brought into direct contact with the surface of a neutral metal object, the extra electrons present on the surface of the rod transferred to the surface of the neutral object. As a result, the neutral object gains extra electrons on its surface and becomes negatively charged."]
+        },
+        {
+          "questionNo": 2,
+          "question": "What is induction? Explain the process of charging a neutral object by induction using a negatively charged rod. Describe in detail how electrons move during this process.",
+          "text_area": "",
+          "answer": ["When a charged object is brought near a neutral object without touching it, the electrons in the neutral object rearrange themselves. The side of the neutral object closer to the charged object develops an opposite charge, while the far side develops a similar charge as the charged object. This entire process is known as induction, and the rearrangement of charges in the neutral object is called polarisation.<br>When the negatively charged rod is brought near the neutral object, the electrons in the neutral object are repelled and move to the far side of the object. This leaves the side of the neutral object closest to the rod positively charged, while the side farther away becomes negatively charged due to the accumulation of electrons."]
+        }
+      ]
+    }
+  ]
+}
